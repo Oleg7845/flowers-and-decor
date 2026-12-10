@@ -955,6 +955,10 @@ footer .copyright h4 {
         padding: 1rem 0;
     }
 
+    footer .legal li {
+        text-align: center;
+    }
+
     footer .copyright {
         padding: 1rem 0;
     }
