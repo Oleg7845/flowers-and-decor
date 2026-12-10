@@ -934,6 +934,14 @@ footer .copyright h4 {
 }
 
 @media (max-width: 768px) {
+    section.about .section_title {
+        text-align: center;
+    }
+
+    section.contacts .contact__info h2 {
+        text-align: center;
+    }
+
     footer .logo {
         text-align: center;
     }
